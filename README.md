@@ -1,2 +1,0 @@
-# ALLOOWWW-SAYANGKU-SINDIII-HIHI
-emmm apaaa nyakk
